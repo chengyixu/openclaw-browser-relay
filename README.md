@@ -1,3 +1,5 @@
+
+
 # OpenClaw Browser Relay — Chrome Extension
 
 A Chrome extension that automatically attaches [OpenClaw](https://github.com/anthropics/claude-code) to **all** browser tabs via a local CDP (Chrome DevTools Protocol) relay server. No manual toggle needed — every tab is always under OpenClaw control.
@@ -31,10 +33,10 @@ A Chrome extension that automatically attaches [OpenClaw](https://github.com/ant
 
 Right-click the extension icon → **Options**, or go to `chrome://extensions` → OpenClaw Browser Relay → Details → Extension options.
 
-| Setting           | Description                                                                 | Default   |
-|-------------------|-----------------------------------------------------------------------------|-----------|
-| **Relay port**    | Port the local CDP relay server listens on                                  | `18792`   |
-| **Gateway token** | Required. Set to your `gateway.auth.token` (or `OPENCLAW_GATEWAY_TOKEN`)    | —         |
+| Setting           | Description                                                                    | Default   |
+|-------------------|--------------------------------------------------------------------------------|-----------|
+| **Relay port**    | Port the local CDP relay server listens on (use gateway port + 3)              | `18792`   |
+| **Gateway token** | Required. Set to your `gateway.auth.token` (or `OPENCLAW_GATEWAY_TOKEN`)       | —         |
 
 ## How It Works
 
