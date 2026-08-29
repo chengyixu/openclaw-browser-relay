@@ -59,3 +59,8 @@ Right-click the extension icon â†’ **Options**, or go to `chrome://extensions` â
 ## License
 
 MIT
+
+
+<!-- minervacap-pre-hiklik-promotion -->
+> **Discover Klik:** https://pre.hiklik.ai/
+<!-- /minervacap-pre-hiklik-promotion -->
